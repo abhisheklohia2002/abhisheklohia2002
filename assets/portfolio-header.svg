@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="188" viewBox="0 0 900 188" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102339"/><stop offset="1" stop-color="#0B1727"/>
+    </linearGradient>
+    <linearGradient id="line" x1="44" y1="167" x2="860" y2="167" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72EFF8"/><stop offset="0.7" stop-color="#A393FA"/><stop offset="1" stop-color="#A393FA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="899" height="187" rx="21" fill="url(#bg)" stroke="#36546B"/>
+  <g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+    <text x="44" y="45" fill="#8CF0F5" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+    <text x="42" y="97" fill="#F7FAFF" font-size="40" font-weight="700">Build. Connect. Ship.</text>
+    <text x="45" y="132" fill="#BDCEDF" font-size="18">APIs  /  Data  /  Real-time workflows</text>
+  </g>
+  <g transform="translate(653,31)">
+    <path d="M28 42H89L120 16H171 M28 42H89L120 80H173 M88 43V112H139" stroke="#355877" stroke-width="2" stroke-linecap="round"/>
+    <path d="M89 42L120 16H171" stroke="#65DEE8" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+    <circle cx="28" cy="42" r="8" fill="#0D2133" stroke="#65DEE8" stroke-width="2"/>
+    <circle cx="89" cy="42" r="9" fill="#172740" stroke="#A393FA" stroke-width="2"/>
+    <circle cx="171" cy="16" r="7" fill="#17374A" stroke="#65DEE8" stroke-width="2"/>
+    <circle cx="173" cy="80" r="7" fill="#182844" stroke="#A393FA" stroke-width="2"/>
+    <circle cx="139" cy="112" r="6" fill="#224256" stroke="#65DEE8" stroke-width="2"/>
+  </g>
+  <path d="M44 164H860" stroke="url(#line)" stroke-width="2" stroke-linecap="round"/>
+</svg>
