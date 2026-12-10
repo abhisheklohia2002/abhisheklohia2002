@@ -25,7 +25,7 @@ I built a browser-based editor where teammates can draw and edit diagrams togeth
 I built Go APIs and React workflows for courses, assignments, assessments, and certifications, with PostgreSQL and GORM for the data layer.
 
 **Go · Gin · GORM · PostgreSQL · React**  
-[Frontend repository](https://github.com/abhisheklohia2002/LMS-Training-portal-v1)
+[Frontend repository](https://github.com/abhisheklohia2002/LMS-Training-portal-v1) · [Live frontend preview](https://lms-training-portal-v1.onrender.com/)
 
 ### StitchMate · Tailoring marketplace prototype
 
